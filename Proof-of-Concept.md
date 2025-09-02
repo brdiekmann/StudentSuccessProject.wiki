@@ -8,7 +8,7 @@
 
 * Add assignments/exams manually or parse syllabi (only the page containing dates) with AI 
 
-**  Use (preferably free) AI API (Gemini for now). Zod validation -> stored in “tasks” after review, can be mannually viewed 
+**  Use (preferably free) AI API (Gemini for now). Zod validation -> stored in “tasks” after review, can be manually viewed 
 
 * Automate study blocks and have them be placeable (click & drag, snaps by 15-min increments) anywhere in the schedule for manual tweaks 
 
