@@ -46,4 +46,8 @@
 
 7. The system should allow users to create an account 
 
-7.1. Users should be able to reset their password 
+7.1. Users should be able to reset their password
+
+8. The system should notify the user of a time overlap
+
+8.1 If a user tries to add something to the calendar and it conflicts with another event/block, the system should ask the user if they wish to proceed with the addition. 
